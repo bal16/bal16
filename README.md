@@ -75,7 +75,7 @@
   </picture>
 </p>
 
-<!-- Streak: daily contribution run. Productive hours: commit times in Asia/Jakarta. -->
+<!-- Streak: daily contribution run. -->
 <p align="center">
   <picture>
     <source
@@ -87,15 +87,18 @@
       alt="Contribution streak" height="170"
     />
   </picture>
-  <!-- streak service down for now -->
+</p>
+
+<!-- ShieldCN: Lifetime commit history chart -->
+<p align="center">
   <picture>
     <source
-      srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bal16&theme=github_dark&timeZone=Asia/Jakarta"
+      srcset="https://shieldcn.dev/chart/github/commits/bal16.svg?mode=dark"
       media="(prefers-color-scheme: dark)"
     />
     <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bal16&theme=github&timeZone=Asia/Jakarta"
-      alt="Productive hour distribution" height="170"
+      src="https://shieldcn.dev/chart/github/commits/bal16.svg?mode=light"
+      alt="Lifetime commit history"
     />
   </picture>
 </p>
