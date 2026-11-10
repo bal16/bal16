@@ -106,10 +106,5 @@
 ---
 
 <p align="center">
-  <a href="https://ahmadhamidbalya.vercel.app"><strong>ahmadhamidbalya.vercel.app</strong></a>
-  &nbsp;<i>(my portfolio)</i>
-  &nbsp;·&nbsp;
-  <i>or</i>
-  &nbsp;·&nbsp;
-  <i>Check out my repositories below</i>
+  Visit my portfolio at <a href="https://ahmadhamidbalya.vercel.app"><strong>ahmadhamidbalya.vercel.app</strong></a> or explore my repositories below 👇
 </p>
