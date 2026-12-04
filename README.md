@@ -103,6 +103,16 @@
   </picture>
 </p>
 
+<!-- Seasonal gimmick: GitHub Wrapped card -->
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/bal16">
+    <img
+      src="https://git-wrapped.com/api/github/wrapped-card?username=bal16&theme=0"
+      alt="My 2026 GitHub Wrapped"
+    />
+  </a>
+</p>
+
 ---
 
 <p align="center">
