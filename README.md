@@ -110,7 +110,7 @@
       src="https://git-wrapped.com/api/github/wrapped-card?username=bal16&theme=0"
       alt="My 2026 GitHub Wrapped"
     />
-       <i>(click me! 👆)</i>i>
+       <i>(click me! 👆)</i>
   </a>
 </p>
 
